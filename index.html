@@ -378,7 +378,7 @@
   loadImageAsset('range', 'ampumarata1502.jpg');
   loadImageAsset('target', 'maalitaulu03.png');
   loadImageAsset('rearSight', 'takatahtain.PNG');
-  loadImageAsset('rifle', 'kiv2830.jpg');
+  loadImageAsset('rifle', 'kiv2830.png');
   loadImageAsset('bullet', 'patruuna.png');
 
   // --- WEB AUDIO API: MOSIN-NAGANT LAUKAUSÄÄNI ---
@@ -1059,6 +1059,7 @@ const btnDiffNormal = document.getElementById('btnDiffNormal');
     } else {
       drawFallbackRange(w, h, false);
     }
+ }
 
     if (gameState === STATES.INTRO || gameState === STATES.START) {
       ctx.save();
@@ -1071,8 +1072,8 @@ const btnDiffNormal = document.getElementById('btnDiffNormal');
         ctx.shadowBlur = 20;
         ctx.drawImage(assets.rifle.img, -rw / 2, -rh / 2, rw, rh);
       } else {
-        drawFallbackRifleOnMat(w, h);
-      }
+        
+      
       ctx.restore();
     }
   }
